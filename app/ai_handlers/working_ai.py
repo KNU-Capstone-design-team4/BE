@@ -6,7 +6,7 @@ import numpy as np
 import asyncio
 from typing import Dict, Optional, Any, Tuple, List
 from openai import AsyncOpenAI
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app import schemas
