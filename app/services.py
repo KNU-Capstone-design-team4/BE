@@ -1,6 +1,6 @@
 import os
 from sqlalchemy.ext.asyncio import AsyncSession
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from . import crud, models, schemas
 from .ai_handlers import working_ai, foreign_ai, house_ai, attorney_ai
 

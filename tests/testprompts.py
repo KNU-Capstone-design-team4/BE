@@ -2,7 +2,7 @@ import os
 from openai import AsyncOpenAI
 from sqlalchemy.ext.asyncio import AsyncSession
 from docx import Document
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 import numpy as np
 import asyncio  # 1. (추가) RAG용
 import numpy as np  # 2. (추가) RAG용
